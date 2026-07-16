@@ -1,12 +1,12 @@
-# WeiYa Theme
+# WeiYa
 
 一款安静、克制、适合长时间阅读的 Obsidian 主题，视觉取向接近 macOS 原生界面。
 
 A quiet, restrained Obsidian theme designed for long reading sessions, with a macOS-inspired visual direction.
 
-![WeiYa Theme dark preview](screenshots/dark.png)
+![WeiYa dark preview](screenshots/dark.png)
 
-![WeiYa Theme light preview](screenshots/light.png)
+![WeiYa light preview](screenshots/light.png)
 
 ## 中文
 
@@ -23,14 +23,14 @@ A quiet, restrained Obsidian theme designed for long reading sessions, with a ma
 
 1. 打开 Obsidian 的“设置”。
 2. 进入“外观”→“主题”→“管理”。
-3. 搜索 `WeiYa Theme`，点击“安装并使用”。
+3. 搜索 `WeiYa`，点击“安装并使用”。
 
 ### 手动安装
 
 1. 下载 Release 中的 `manifest.json` 和 `theme.css`。
-2. 在知识库中创建 `.obsidian/themes/WeiYa Theme/`。
+2. 在知识库中创建 `.obsidian/themes/WeiYa/`。
 3. 将两个文件放入该目录。
-4. 重启或重新加载 Obsidian，然后在“设置”→“外观”中选择 `WeiYa Theme`。
+4. 重启或重新加载 Obsidian，然后在“设置”→“外观”中选择 `WeiYa`。
 
 ### 兼容性
 
@@ -40,7 +40,7 @@ A quiet, restrained Obsidian theme designed for long reading sessions, with a ma
 
 ### 设计原则
 
-WeiYa Theme 保持低选择器复杂度，以官方变量为主，只为阅读间距、Callout、代码块、表格和侧边栏补充必要样式。主题不隶属于 Apple 或 Obsidian 官方。
+WeiYa 保持低选择器复杂度，以官方变量为主，只为阅读间距、Callout、代码块、表格和侧边栏补充必要样式。主题不隶属于 Apple 或 Obsidian 官方。
 
 ### 反馈
 
@@ -61,14 +61,14 @@ WeiYa Theme 保持低选择器复杂度，以官方变量为主，只为阅读�
 
 1. Open Obsidian **Settings**.
 2. Go to **Appearance** → **Themes** → **Manage**.
-3. Search for `WeiYa Theme`, then select **Install and use**.
+3. Search for `WeiYa`, then select **Install and use**.
 
 ### Manual installation
 
 1. Download `manifest.json` and `theme.css` from the latest Release.
-2. Create `.obsidian/themes/WeiYa Theme/` inside your vault.
+2. Create `.obsidian/themes/WeiYa/` inside your vault.
 3. Place both files in that folder.
-4. Reload Obsidian and select `WeiYa Theme` under **Settings** → **Appearance**.
+4. Reload Obsidian and select `WeiYa` under **Settings** → **Appearance**.
 
 ### Compatibility
 
@@ -78,7 +78,7 @@ WeiYa Theme 保持低选择器复杂度，以官方变量为主，只为阅读�
 
 ### Design principles
 
-WeiYa Theme keeps selector complexity low, prioritizes official variables, and adds only focused styles for reading rhythm, callouts, code, tables, and sidebars. This project is not affiliated with Apple or Obsidian.
+WeiYa keeps selector complexity low, prioritizes official variables, and adds only focused styles for reading rhythm, callouts, code, tables, and sidebars. This project is not affiliated with Apple or Obsidian.
 
 ### Feedback
 
