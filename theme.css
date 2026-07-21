@@ -255,11 +255,24 @@ body {
   overflow: hidden;
 }
 
-.markdown-rendered th,
-.markdown-source-view.mod-cm6 .cm-table-widget th {
+.markdown-rendered table thead tr,
+.markdown-source-view.mod-cm6 .cm-table-widget table thead tr {
   background: var(--background-secondary);
+}
+
+.markdown-rendered table thead th,
+.markdown-source-view.mod-cm6 .cm-table-widget table thead th {
+  background: transparent;
+  border-inline: 0;
+  border-left: 0;
+  border-right: 0;
   color: var(--text-normal);
   font-weight: 600;
+}
+
+.markdown-rendered table thead th:not(:last-child),
+.markdown-source-view.mod-cm6 .cm-table-widget table thead th:not(:last-child) {
+  border-inline-end: 1px solid var(--background-modifier-border);
 }
 
 .markdown-rendered :is(th, td),
