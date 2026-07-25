@@ -48,7 +48,7 @@ body {
   --blockquote-border-thickness: 2px;
   --table-border-width: 1px;
   --table-header-weight: 600;
-  --table-row-alt-background: transparent;
+  --table-row-alt-background: var(--background-primary-alt);
   --callout-border-width: 1px;
   --callout-padding: 12px 14px;
 }
