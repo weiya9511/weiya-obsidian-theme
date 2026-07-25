@@ -221,6 +221,11 @@ body {
   padding: 0.1em 0.34em;
 }
 
+.markdown-rendered :not(pre) > code,
+.markdown-source-view.mod-cm6 span.cm-inline-code {
+  color: var(--text-accent);
+}
+
 .markdown-rendered pre {
   background: var(--code-background);
   border: 1px solid var(--background-modifier-border);
