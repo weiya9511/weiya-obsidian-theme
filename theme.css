@@ -203,8 +203,8 @@ body {
 
 /* Callouts */
 .callout {
-  background-color: rgba(var(--callout-color), 0.08);
-  border: 1px solid rgba(var(--callout-color), 0.22);
+  background-color: color-mix(in srgb, var(--callout-color) 8%, transparent);
+  border: 1px solid color-mix(in srgb, var(--callout-color) 22%, transparent);
   border-radius: var(--callout-radius);
   box-shadow: none;
 }
