@@ -323,6 +323,23 @@ body {
   font-weight: 500;
 }
 
+/* Claudian user messages */
+body.theme-light .claudian-message-user {
+  background: #f0f1f2;
+  border: 1px solid #dadde1;
+  color: #242426;
+  border-radius: 10px;
+  border-end-end-radius: 4px;
+}
+
+body.theme-dark .claudian-message-user {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  color: var(--text-normal);
+  border-radius: 10px;
+  border-end-end-radius: 4px;
+}
+
 /* Mobile-safe fallback */
 body.is-mobile {
   --file-line-width: 100%;
