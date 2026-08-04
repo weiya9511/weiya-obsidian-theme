@@ -280,6 +280,28 @@ body {
   border-inline-end: 1px solid var(--background-modifier-border);
 }
 
+.markdown-rendered table tbody tr:nth-child(odd),
+.markdown-source-view.mod-cm6 .cm-table-widget table tbody tr:nth-child(odd) {
+  background-color: var(--table-background);
+}
+
+.markdown-rendered table tbody tr:nth-child(even),
+.markdown-source-view.mod-cm6 .cm-table-widget table tbody tr:nth-child(even) {
+  background-color: var(--table-row-alt-background);
+}
+
+@media (hover: hover) {
+  .markdown-rendered table tbody tr:nth-child(odd):hover,
+  .markdown-source-view.mod-cm6 .cm-table-widget table tbody tr:nth-child(odd):hover {
+    background-color: var(--table-row-background-hover);
+  }
+
+  .markdown-rendered table tbody tr:nth-child(even):hover,
+  .markdown-source-view.mod-cm6 .cm-table-widget table tbody tr:nth-child(even):hover {
+    background-color: var(--table-row-alt-background-hover);
+  }
+}
+
 .markdown-rendered :is(th, td),
 .markdown-source-view.mod-cm6 .cm-table-widget :is(th, td) {
   border-color: var(--background-modifier-border);
